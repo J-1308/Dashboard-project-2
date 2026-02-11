@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4xy+vkmj80J9oQvPVPJzJf2P+K2Z6eL4Z9BtV1nN6cw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="brand">
+          <i class="fa-solid fa-table-cells-large"></i>
+          <h1>Dashboard</h1>
+        </div>
+
+        <nav class="menu primary-menu">
+          <a href="#"><i class="fa-solid fa-house"></i>Home</a>
+          <a href="#"><i class="fa-regular fa-id-card"></i>Profile</a>
+          <a href="#"><i class="fa-solid fa-message"></i>Messages</a>
+          <a href="#"><i class="fa-regular fa-clock"></i>History</a>
+          <a href="#"><i class="fa-regular fa-file-lines"></i>Tasks</a>
+          <a href="#"><i class="fa-solid fa-user-group"></i>Communities</a>
+        </nav>
+
+        <nav class="menu secondary-menu">
+          <a href="#"><i class="fa-solid fa-gear"></i>Settings</a>
+          <a href="#"><i class="fa-regular fa-circle-question"></i>Support</a>
+          <a href="#"><i class="fa-solid fa-shield-heart"></i>Privacy</a>
+        </nav>
+      </aside>
+
+      <main class="content-area">
+        <header class="top">
+          <div class="search-row">
+            <button class="icon-btn" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <input type="text" placeholder="Search projects..." />
+            <button class="icon-btn" aria-label="Notifications">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+            <img
+              class="avatar avatar-sm"
+              src="https://avatars.githubusercontent.com/u/583231?v=4"
+              alt="Morgan avatar"
+            />
+            <p class="top-user">Morgan Oakley</p>
+          </div>
+
+          <div class="profile-row">
+            <div class="greeting">
+              <img
+                class="avatar avatar-lg"
+                src="https://avatars.githubusercontent.com/u/583231?v=4"
+                alt="Morgan avatar"
+              />
+              <div>
+                <p>Hi there,</p>
+                <h2>Morgan Oakley (@morgan)</h2>
+              </div>
+            </div>
+            <div class="actions">
+              <button>New</button>
+              <button>Upload</button>
+              <button>Share</button>
+            </div>
+          </div>
+        </header>
+
+        <section class="main-grid">
+          <section class="projects">
+            <h3>Your Projects</h3>
+            <div class="project-grid">
+              <article class="card">
+                <h4>Super Cool Project</h4>
+                <p>
+                  Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh
+                  erat, id facilisis felis accumsan nec.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+
+              <article class="card">
+                <h4>Less Cool Project</h4>
+                <p>
+                  Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque
+                  sed dolor tincidunt, consectetur sapien et, facilisis dolor.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+
+              <article class="card">
+                <h4>Impossible App</h4>
+                <p>
+                  In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a
+                  placerat velit sagittis id.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+
+              <article class="card">
+                <h4>Easy Peasy App</h4>
+                <p>
+                  Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim
+                  urna eget accumsan aliquam.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+
+              <article class="card">
+                <h4>Ad Blocker</h4>
+                <p>
+                  Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel,
+                  pharetra hendrerit felis.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+
+              <article class="card">
+                <h4>Money Maker</h4>
+                <p>
+                  Praesent convallis, libero quis congue elementum, nunc ante
+                  faucibus sapien, ac scelerisque tortor purus sit amet ex.
+                </p>
+                <div class="card-actions">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-eye"></i>
+                  <i class="fa-solid fa-code-branch"></i>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <aside class="right-column">
+            <section class="panel">
+              <h3>Announcements</h3>
+              <div class="announcements">
+                <article>
+                  <h4>Site Maintenance</h4>
+                  <p>
+                    Vestibulum condimentum tellus lacus, in accumsan elit maximus ac.
+                    Donec hendrerit sodales congue.
+                  </p>
+                </article>
+                <article>
+                  <h4>Community Share Day</h4>
+                  <p>
+                    Nam vel lectus tincidunt, rutrum nulla eu, ornare libero. Aliquam
+                    dictum accumsan porttitor.
+                  </p>
+                </article>
+                <article>
+                  <h4>Updated Privacy Policy</h4>
+                  <p>
+                    Phasellus efficitur nisi eget elit consectetur, eget condimentum
+                    ante auctor.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section class="panel">
+              <h3>Trending</h3>
+              <div class="trending">
+                <article class="trend-item">
+                  <img src="https://i.pravatar.cc/100?img=14" alt="@tegan avatar" />
+                  <div>
+                    <strong>@tegan</strong>
+                    <p>World Peace Builder</p>
+                  </div>
+                </article>
+                <article class="trend-item">
+                  <img src="https://avatars.githubusercontent.com/u/583231?v=4" alt="@morgan avatar" />
+                  <div>
+                    <strong>@morgan</strong>
+                    <p>Super Cool Project</p>
+                  </div>
+                </article>
+                <article class="trend-item">
+                  <img src="https://i.pravatar.cc/100?img=12" alt="@kendall avatar" />
+                  <div>
+                    <strong>@kendall</strong>
+                    <p>Life Changing App</p>
+                  </div>
+                </article>
+                <article class="trend-item">
+                  <img src="https://i.pravatar.cc/100?img=36" alt="@alex avatar" />
+                  <div>
+                    <strong>@alex</strong>
+                    <p>No Traffic Maker</p>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
